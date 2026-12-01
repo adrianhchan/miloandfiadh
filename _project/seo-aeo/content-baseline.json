@@ -2,12 +2,13 @@
   "revision": "a3ea581",
   "pages": {
     "index.html": {
-      "text": "6ece3bba490171e56436c02adb2ba11a804327f55f37e6ee747c44449045f5b1",
+      "text": "a4e1bb6c6cbc168d276692a6789d2d5eae6867d0f9a934c6b088c6449887f8dd",
       "images": [
         " class=\"nav-background\" src=\"assets/images/Nav%20Background.svg\" alt=\"\" aria-hidden=\"true\"",
         " src=\"assets/images/Logo%20Nav.png\" alt=\"Milo and Fiadh\" width=\"682\" height=\"682\" fetchpriority=\"high\"",
         " src=\"assets/images/paw%20icon%20left.svg\" alt=\"\" width=\"32\" height=\"35\"",
         " src=\"assets/images/paw%20icon%20right.svg\" alt=\"\" width=\"31\" height=\"29\"",
+        " src=\"assets/images/christmas-video-thumbnail.jpg\" width=\"1280\" height=\"720\" alt=\"\" loading=\"lazy\" decoding=\"async\"",
         " src=\"assets/images/Book%20Circle%20001.png\" alt=\"Milo and Fiadh reading together on a cozy red sofa\" width=\"762\" height=\"762\" loading=\"lazy\"",
         " src=\"assets/images/Book%20Circle%20002.png\" alt=\"Milo and Fiadh exploring their sunny backyard\" width=\"762\" height=\"762\" loading=\"lazy\"",
         " src=\"assets/images/Book%20Circle%20003.png\" alt=\"Milo and Fiadh enjoying a tasty snack together\" width=\"762\" height=\"762\" loading=\"lazy\"",
@@ -83,10 +84,11 @@
       ]
     },
     "a-milo-and-fiadh-christmas.html": {
-      "text": "500c6447483f487ea7dfd353ff2fb2ba9df08c7706ff44a1d0df7f3665e6f175",
+      "text": "b89776772eb19fc5fbc7ef0abef29507195a60b1879b5d847438d400784307d0",
       "images": [
         " src=\"assets/images/Book%20Logo%20004.png\" alt=\"Milo and Fiadh\" width=\"682\" height=\"682\" fetchpriority=\"high\"",
         " class=\"hero-book-title\" src=\"assets/images/Book%20Title%20004.png\" alt=\"A Milo and Fiadh Christmas\" fetchpriority=\"high\"",
+        " src=\"assets/images/christmas-video-thumbnail.jpg\" width=\"1280\" height=\"720\" alt=\"\" loading=\"lazy\" decoding=\"async\"",
         " class=\"character-portrait\" src=\"assets/images/Milo%20Circle.png\" alt=\"Milo, a fluffy little white dog, snuggled in an orange chair\" width=\"1263\" height=\"1263\" loading=\"lazy\"",
         " class=\"character-portrait\" src=\"assets/images/Fiadh%20Circle.png\" alt=\"Fiadh smiling and waving, wearing her pink knitted hat and scarf\" width=\"1263\" height=\"1263\" loading=\"lazy\"",
         " src=\"assets/images/Book%20Circle%20001.png\" alt=\"Milo and Fiadh reading together on a cozy red sofa\" width=\"762\" height=\"762\" loading=\"lazy\"",
@@ -122,7 +124,7 @@
     }
   },
   "styles": {
-    "styles.css": "875bf31e1fd0f5c2cc499ce428395350402b6687d5e8bb32c5f6fb2962569296",
+    "styles.css": "4eecf3341c573e22397424b7fec58f080db842a4a61335bb4e2d1bfcbac35aae",
     "book-details.css": "29b10bc6d409d6951e5317161a7197b9c286272fe36c2d5eaf538fa9d3ae5ade"
   },
   "images": {

@@ -73,4 +73,27 @@ if (heroCard && heroClose && heroRestore) {
   }
 }
 
+// Leave the poster as a YouTube link when JavaScript is unavailable.
+const christmasPoster = document.querySelector('a.christmas-video-poster');
+if (christmasPoster) {
+  const videoId = new URL(christmasPoster.href).searchParams.get('v');
+  const playButton = document.createElement('button');
+  playButton.type = 'button';
+  playButton.className = christmasPoster.className;
+  playButton.setAttribute('aria-label', christmasPoster.getAttribute('aria-label'));
+  playButton.append(...christmasPoster.childNodes);
+  christmasPoster.replaceWith(playButton);
+
+  playButton.addEventListener('click', () => {
+    const player = document.createElement('iframe');
+    player.title = 'A Milo and Fiadh Christmas';
+    player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    player.allowFullscreen = true;
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+    player.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&playsinline=1`;
+    playButton.replaceWith(player);
+    player.focus({ preventScroll: true });
+  }, { once: true });
+}
+
 document.querySelector('#copyright-year').textContent = new Date().getFullYear();
